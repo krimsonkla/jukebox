@@ -19,7 +19,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio",
 ]
 dependencies = [
-    "httpx>=0.27,<1",
+    "httpx>=0.29.0,<1",
     "pydantic>=2.14.1,<3",
     "pydantic-settings>=2.16.3,<3",
     "dishka>=1.4,<2",
